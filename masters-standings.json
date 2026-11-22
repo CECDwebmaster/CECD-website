@@ -1,6 +1,5 @@
 {
-  "source": "GREG CECD Master Database, P08B corrected 2026-11-18 13:15 EST",
-  "verified": true,
+  "source": "GREG_CECD_V7_2026-11-22.xlsx (cached Masters totals)",
   "season": "2026–2027",
   "divisions": {
     "Pro Men": [
@@ -10,7 +9,7 @@
       ],
       [
         "Gregg Myers",
-        16
+        17
       ],
       [
         "Joe Villeneuve",
@@ -18,7 +17,11 @@
       ],
       [
         "Kerry Siler",
-        11
+        14
+      ],
+      [
+        "Butch Unger",
+        13
       ],
       [
         "Bruce Wolf",
@@ -27,10 +30,6 @@
       [
         "Bob Hovatter",
         8
-      ],
-      [
-        "Butch Unger",
-        7
       ],
       [
         "Tom Plumpton",
@@ -84,10 +83,14 @@
     "Pro Ladies": [
       [
         "Marie Collette",
-        24
+        29
       ],
       [
         "Belinda Jones",
+        15
+      ],
+      [
+        "Carla Resh",
         12
       ],
       [
@@ -96,18 +99,14 @@
       ],
       [
         "Carol Wolf",
-        9
-      ],
-      [
-        "Carla Resh",
-        8
-      ],
-      [
-        "Colleen Jakacky",
-        8
+        11
       ],
       [
         "Fran Bakker",
+        9
+      ],
+      [
+        "Colleen Jakacky",
         8
       ],
       [
@@ -134,7 +133,15 @@
     "Amateur Men": [
       [
         "Richard Lange",
-        34
+        37
+      ],
+      [
+        "Rick Arreola",
+        14
+      ],
+      [
+        "Daniel Rocha",
+        10
       ],
       [
         "Joe Gruff",
@@ -145,7 +152,7 @@
         9
       ],
       [
-        "Rick Arreola",
+        "Richard Morse",
         9
       ],
       [
@@ -153,16 +160,12 @@
         7
       ],
       [
-        "Daniel Rocha",
+        "Donald Stoneburner",
         7
       ],
       [
         "Gordon Arruda",
         7
-      ],
-      [
-        "Richard Morse",
-        5
       ],
       [
         "Gerald Brill",
@@ -193,10 +196,6 @@
         1
       ],
       [
-        "Donald Stoneburner",
-        1
-      ],
-      [
         "Mike Therieau",
         1
       ]
@@ -211,12 +210,16 @@
         7
       ],
       [
+        "Karen Arreola",
+        6
+      ],
+      [
         "Laura Dean",
         6
       ],
       [
-        "Karen Arreola",
-        5
+        "Fran Coggeshall",
+        4
       ],
       [
         "Hughette Crumpler",
@@ -227,15 +230,15 @@
         3
       ],
       [
-        "Fran Coggeshall",
-        2
-      ],
-      [
         "Marie Raccio",
         2
       ],
       [
         "Chris Duetsch",
+        1
+      ],
+      [
+        "Joyce Raffen",
         1
       ],
       [
