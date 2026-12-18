@@ -88,7 +88,7 @@ function renderTournamentResult(value,featured=false){
  const box=document.getElementById(featured?'latestbox':'resultbox');box.replaceChildren();box.classList.remove('latest-result');
  const e=officialResults.find(x=>String(x[0])===value);box.classList.toggle('hidden',!e);if(!e){const audit=document.getElementById('result-audit-note');if(audit)audit.textContent='Select a tournament to review its documented placements. Points reconciliation is pending.';return;}
  let resultsPanel=box;
- if(featured||value===latestTournament||e[6]){
+ if(featured||Array.isArray(e[5])){
    box.classList.add('latest-result');
    const figure=document.createElement('figure');figure.className='latest-photo';
    const photo=e[6];
