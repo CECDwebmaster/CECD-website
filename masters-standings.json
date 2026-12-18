@@ -1,18 +1,30 @@
 {
-  "source": "GREG_CECD_V7_2026-11-22.xlsx (cached Masters totals)",
+  "source": "STATS 2026-2027MaryAgness - V19.numbers (updated December 17, 2026; imported December 18, 2026)",
   "season": "2026–2027",
   "divisions": {
     "Pro Men": [
       [
         "Bill Beechum",
-        19
+        27
       ],
       [
         "Gregg Myers",
         17
       ],
       [
+        "Bruce Wolf",
+        14
+      ],
+      [
+        "Butch Unger",
+        14
+      ],
+      [
         "Joe Villeneuve",
+        14
+      ],
+      [
+        "John Schmid",
         14
       ],
       [
@@ -20,20 +32,20 @@
         14
       ],
       [
-        "Butch Unger",
-        13
+        "Tom Plumpton",
+        12
       ],
       [
-        "Bruce Wolf",
-        9
+        "Jeff Goodberry",
+        10
       ],
       [
         "Bob Hovatter",
         8
       ],
       [
-        "Tom Plumpton",
-        6
+        "George Harris",
+        8
       ],
       [
         "Tom Winkelspecht",
@@ -44,19 +56,7 @@
         5
       ],
       [
-        "John Schmid",
-        5
-      ],
-      [
-        "Jeff Goodberry",
-        4
-      ],
-      [
-        "George Harris",
-        3
-      ],
-      [
-        "James Goodberry",
+        "Jim Goodberry",
         3
       ],
       [
@@ -64,11 +64,7 @@
         3
       ],
       [
-        "Tom Knoepfel",
-        3
-      ],
-      [
-        "Ed Fairhurst",
+        "Edward Fairhurst",
         2
       ],
       [
@@ -83,19 +79,19 @@
     "Pro Ladies": [
       [
         "Marie Collette",
-        29
+        31
+      ],
+      [
+        "Connie Mallory",
+        17
+      ],
+      [
+        "Carla Resh",
+        16
       ],
       [
         "Belinda Jones",
         15
-      ],
-      [
-        "Carla Resh",
-        12
-      ],
-      [
-        "Connie Mallory",
-        12
       ],
       [
         "Carol Wolf",
@@ -106,34 +102,50 @@
         9
       ],
       [
+        "Karen Siler",
+        9
+      ],
+      [
         "Colleen Jakacky",
         8
       ],
       [
         "Jane Plumpton",
-        7
+        8
       ],
       [
-        "Karen Siler",
-        6
+        "Mona Clark",
+        7
       ],
       [
         "Sheila Winkelspecht",
         5
       ],
       [
-        "Mona Clark",
-        4
-      ],
-      [
         "Sally Agnello",
         3
+      ],
+      [
+        "Betty Maguire",
+        1
       ]
     ],
     "Amateur Men": [
       [
         "Richard Lange",
-        37
+        43
+      ],
+      [
+        "Bob Murphy",
+        21
+      ],
+      [
+        "David Herrington",
+        20
+      ],
+      [
+        "Richard Morse",
+        15
       ],
       [
         "Rick Arreola",
@@ -148,16 +160,12 @@
         10
       ],
       [
-        "Dave Herrington",
-        9
+        "Joseph Tarr",
+        10
       ],
       [
-        "Richard Morse",
-        9
-      ],
-      [
-        "Bob Murphy",
-        7
+        "Gary Capko",
+        8
       ],
       [
         "Donald Stoneburner",
@@ -168,16 +176,20 @@
         7
       ],
       [
+        "Stan LaMuth",
+        5
+      ],
+      [
+        "Bob Gleason",
+        4
+      ],
+      [
+        "Bob Tipper",
+        4
+      ],
+      [
         "Gerald Brill",
         4
-      ],
-      [
-        "Joe Tarr",
-        4
-      ],
-      [
-        "Gary Capko",
-        3
       ],
       [
         "Joseph Marx",
@@ -188,6 +200,14 @@
         3
       ],
       [
+        "Tom Knoepfel",
+        3
+      ],
+      [
+        "Robert Bloor",
+        2
+      ],
+      [
         "Bob Brinckerhoff",
         1
       ],
@@ -196,7 +216,11 @@
         1
       ],
       [
-        "Mike Therieau",
+        "Michael Therieau",
+        1
+      ],
+      [
+        "Rick Strimback",
         1
       ]
     ],
@@ -206,20 +230,24 @@
         19
       ],
       [
-        "Karen Milazzo",
-        7
+        "Fran Coggeshall",
+        9
       ],
       [
         "Karen Arreola",
-        6
+        7
+      ],
+      [
+        "Karen Milazzo",
+        7
       ],
       [
         "Laura Dean",
         6
       ],
       [
-        "Fran Coggeshall",
-        4
+        "Diane Coons",
+        5
       ],
       [
         "Hughette Crumpler",
@@ -230,7 +258,23 @@
         3
       ],
       [
+        "Kathleen Gleason",
+        3
+      ],
+      [
+        "Rita Tipper",
+        3
+      ],
+      [
+        "Joyce Raffen",
+        2
+      ],
+      [
         "Marie Raccio",
+        2
+      ],
+      [
+        "Marsha Feret",
         2
       ],
       [
@@ -238,11 +282,15 @@
         1
       ],
       [
-        "Joyce Raffen",
+        "Linda Gruff",
         1
       ],
       [
-        "Linda Gruff",
+        "Monica McGrath",
+        1
+      ],
+      [
+        "Sue Molchany",
         1
       ]
     ]
