@@ -1,22 +1,34 @@
 {
-  "source": "STATS 2026-2027MaryAgness - V19.numbers (verified and imported December 21, 2026)",
+  "source": "CECD V28 - Results History.xlsm (verified December 23, 2026)",
   "season": "2026–2027",
   "divisions": {
     "Pro Men": [
       [
         "Bill Beechum",
-        27
+        32
       ],
       [
         "Gregg Myers",
-        17
-      ],
-      [
-        "Bruce Wolf",
-        14
+        21
       ],
       [
         "Butch Unger",
+        17
+      ],
+      [
+        "Bob Hovatter",
+        16
+      ],
+      [
+        "John Schmid",
+        15
+      ],
+      [
+        "Kerry Siler",
+        15
+      ],
+      [
+        "Bruce Wolf",
         14
       ],
       [
@@ -24,31 +36,27 @@
         14
       ],
       [
-        "John Schmid",
-        14
-      ],
-      [
-        "Kerry Siler",
-        14
+        "George Harris",
+        13
       ],
       [
         "Tom Plumpton",
         12
       ],
       [
-        "Jeff Goodberry",
-        10
-      ],
-      [
-        "Bob Hovatter",
-        8
-      ],
-      [
-        "George Harris",
-        8
-      ],
-      [
         "Tom Winkelspecht",
+        12
+      ],
+      [
+        "Jeff Goodberry",
+        11
+      ],
+      [
+        "Greg Jones",
+        6
+      ],
+      [
+        "Tom Knoepfel",
         6
       ],
       [
@@ -72,6 +80,10 @@
         2
       ],
       [
+        "Stan Kupiec",
+        2
+      ],
+      [
         "Doug Lane",
         1
       ]
@@ -79,43 +91,43 @@
     "Pro Ladies": [
       [
         "Marie Collette",
-        31
+        37
+      ],
+      [
+        "Carla Resh",
+        28
+      ],
+      [
+        "Belinda Jones",
+        19
       ],
       [
         "Connie Mallory",
         17
       ],
       [
-        "Carla Resh",
-        16
-      ],
-      [
-        "Belinda Jones",
-        15
-      ],
-      [
         "Carol Wolf",
-        11
+        14
       ],
       [
         "Fran Bakker",
-        9
+        14
       ],
       [
         "Karen Siler",
+        14
+      ],
+      [
+        "Jane Plumpton",
+        11
+      ],
+      [
+        "Mona Clark",
         9
       ],
       [
         "Colleen Jakacky",
         8
-      ],
-      [
-        "Jane Plumpton",
-        8
-      ],
-      [
-        "Mona Clark",
-        7
       ],
       [
         "Sheila Winkelspecht",
@@ -137,11 +149,11 @@
       ],
       [
         "Bob Murphy",
-        21
+        30
       ],
       [
         "David Herrington",
-        20
+        27
       ],
       [
         "Richard Morse",
@@ -152,15 +164,15 @@
         14
       ],
       [
-        "Daniel Rocha",
-        10
-      ],
-      [
         "Joe Gruff",
-        10
+        11
       ],
       [
         "Joseph Tarr",
+        11
+      ],
+      [
+        "Daniel Rocha",
         10
       ],
       [
@@ -188,7 +200,15 @@
         4
       ],
       [
+        "Curt Casto",
+        4
+      ],
+      [
         "Gerald Brill",
+        4
+      ],
+      [
+        "Michael Therieau",
         4
       ],
       [
@@ -200,23 +220,11 @@
         3
       ],
       [
-        "Tom Knoepfel",
-        3
-      ],
-      [
         "Robert Bloor",
         2
       ],
       [
         "Bob Brinckerhoff",
-        1
-      ],
-      [
-        "Curt Casto",
-        1
-      ],
-      [
-        "Michael Therieau",
         1
       ],
       [
@@ -227,15 +235,11 @@
     "Amateur Ladies": [
       [
         "Susan Lange",
-        19
+        28
       ],
       [
         "Fran Coggeshall",
-        9
-      ],
-      [
-        "Karen Arreola",
-        7
+        8
       ],
       [
         "Karen Milazzo",
@@ -243,6 +247,10 @@
       ],
       [
         "Laura Dean",
+        7
+      ],
+      [
+        "Karen Arreola",
         6
       ],
       [
@@ -250,11 +258,11 @@
         5
       ],
       [
-        "Hughette Crumpler",
+        "Gayle Schanck",
         4
       ],
       [
-        "Gayle Schanck",
+        "Hughette Crumpler",
         3
       ],
       [
@@ -266,7 +274,11 @@
         3
       ],
       [
-        "Joyce Raffen",
+        "Betty Snow",
+        2
+      ],
+      [
+        "Machiko Foley",
         2
       ],
       [
@@ -282,6 +294,10 @@
         1
       ],
       [
+        "Joyce Raffen",
+        1
+      ],
+      [
         "Linda Gruff",
         1
       ],
@@ -291,6 +307,10 @@
       ],
       [
         "Sue Molchany",
+        1
+      ],
+      [
+        "Susan Roberts",
         1
       ]
     ]
