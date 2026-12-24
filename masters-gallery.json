@@ -50,7 +50,21 @@
           "division": "Amateur Men",
           "champion": "Tom Knoepfel",
           "championPhoto": "masters-photos/2026/amateur-men-champion.jpg",
-          "groupPhoto": "masters-photos/2026/amateur-men-group.jpg"
+          "groupPhoto": "masters-photos/2026/amateur-men-group.jpg",
+          "participants": {
+            "front": [
+              "Richard Lange",
+              "Stan Kupiec",
+              "Richard Morse",
+              "John Schmid"
+            ],
+            "back": [
+              "Paul Jakacky",
+              "Butch Unger",
+              "Tom Knoepfel",
+              "Bill Beechum"
+            ]
+          }
         },
         {
           "id": "amateur-ladies",
