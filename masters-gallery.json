@@ -29,7 +29,21 @@
           "division": "Pro Ladies",
           "champion": "Marie Collette",
           "championPhoto": "masters-photos/2026/pro-ladies-champion.jpg",
-          "groupPhoto": "masters-photos/2026/pro-ladies-group.jpg"
+          "groupPhoto": "masters-photos/2026/pro-ladies-group.jpg",
+          "participants": {
+            "front": [
+              "Mona Clark",
+              "Carla Resh",
+              "Carol Wolf",
+              "Connie Mallory"
+            ],
+            "back": [
+              "Karen Siler",
+              "Fran Bakker",
+              "Jane Plumpton",
+              "Marie Collette"
+            ]
+          }
         },
         {
           "id": "amateur-men",
