@@ -1,0 +1,37 @@
+{
+  "years": [
+    {
+      "year": 2026,
+      "divisions": [
+        {
+          "id": "pro-men",
+          "division": "Pro Men",
+          "champion": "Tom Winkelspecht",
+          "championPhoto": "masters-photos/2026/pro-men-champion.jpg",
+          "groupPhoto": "masters-photos/2026/pro-men-group.jpg"
+        },
+        {
+          "id": "pro-ladies",
+          "division": "Pro Ladies",
+          "champion": "Marie Collette",
+          "championPhoto": "masters-photos/2026/pro-ladies-champion.jpg",
+          "groupPhoto": "masters-photos/2026/pro-ladies-group.jpg"
+        },
+        {
+          "id": "amateur-men",
+          "division": "Amateur Men",
+          "champion": "Tom Knoepfel",
+          "championPhoto": "masters-photos/2026/amateur-men-champion.jpg",
+          "groupPhoto": "masters-photos/2026/amateur-men-group.jpg"
+        },
+        {
+          "id": "amateur-ladies",
+          "division": "Amateur Ladies",
+          "champion": "Susan Lange",
+          "championPhoto": "masters-photos/2026/amateur-ladies-champion.jpg",
+          "groupPhoto": "masters-photos/2026/amateur-ladies-group.jpg"
+        }
+      ]
+    }
+  ]
+}
