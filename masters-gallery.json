@@ -8,7 +8,21 @@
           "division": "Pro Men",
           "champion": "Tom Winkelspecht",
           "championPhoto": "masters-photos/2026/pro-men-champion.jpg",
-          "groupPhoto": "masters-photos/2026/pro-men-group.jpg"
+          "groupPhoto": "masters-photos/2026/pro-men-group.jpg",
+          "participants": {
+            "front": [
+              "George Shaver",
+              "Tom Winkelspecht",
+              "Jeff Goodberry",
+              "Gregg Myers"
+            ],
+            "back": [
+              "Joe Villeneuve",
+              "Bruce Wolf",
+              "Tom Plumpton",
+              "Don Clovis"
+            ]
+          }
         },
         {
           "id": "pro-ladies",

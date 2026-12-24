@@ -64,6 +64,8 @@ main{max-width:1200px} .panel{background:#fff;border:1px solid #b7d0df;border-ra
 #masters .masters-gallery-photos img{display:block;width:100%;height:auto;border-radius:6px;border:1px solid #b7d0df}
 #masters .masters-gallery-photos figcaption{text-align:center;margin-top:8px;font-size:16px;line-height:1.35}
 #masters .masters-gallery-photos figcaption strong{display:block;color:#09365b}
+#masters .masters-gallery-photos .masters-roster-caption{text-align:left;font-size:clamp(13px,1.4vw,16px);line-height:1.5}
+#masters .masters-gallery-photos .masters-roster-caption strong{display:inline}
 #masters .masters-gallery-placeholder{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:3/2;min-height:150px;border:1px dashed #a6c3d4;border-radius:6px;background:#eaf5fc;color:#526f80;padding:16px}
 #masters .masters-gallery-photos .champion-photo{aspect-ratio:1/1}
 #masters .masters-gallery-photos img{object-fit:contain}
@@ -90,7 +92,7 @@ function setMastersView(results){
  for(const [button,active] of [[mastersPointsButton,!results],[mastersResultsButton,results]]){button.classList.toggle('selected',active);button.setAttribute('aria-pressed',String(active));}
  if(results)loadMastersArchive();
 }
-function mastersFigure(photo,caption,detail,group=false){
+function mastersFigure(photo,caption,detail,group=false,participants=null){
  const figure=document.createElement('figure');if(!group)figure.className='champion-figure';
  const alt=caption+' — '+detail;
  function placeholder(){const box=document.createElement('div');box.className='masters-gallery-placeholder'+(group?'':' champion-photo');box.textContent=group?'Group photograph pending':'Champion photograph pending';return box;}
@@ -99,7 +101,15 @@ function mastersFigure(photo,caption,detail,group=false){
   if(photo.startsWith('data:')){img.addEventListener('error',()=>img.replaceWith(placeholder()),{once:true});figure.append(img);}
   else{const link=document.createElement('a');link.href=photo;link.target='_blank';link.rel='noopener';link.setAttribute('aria-label','View photograph: '+alt);img.addEventListener('error',()=>link.replaceWith(placeholder()),{once:true});link.append(img);figure.append(link);}
  }else figure.append(placeholder());
- const fc=document.createElement('figcaption');const name=document.createElement('strong');name.textContent=caption;fc.append(name);if(detail){const text=document.createElement('span');text.textContent=detail;fc.append(text);}figure.append(fc);return figure;
+ const fc=document.createElement('figcaption');
+ if(group&&participants){
+  fc.className='masters-roster-caption';
+  for(const [key,label] of [['front','Front Row (L–R):'],['back','Back Row (L–R):']]){
+   if(!Array.isArray(participants[key])||!participants[key].length)continue;
+   const line=document.createElement('div');const rowLabel=document.createElement('strong');rowLabel.textContent=label+' ';line.append(rowLabel,document.createTextNode(participants[key].join(', ')));fc.append(line);
+  }
+ }else{const name=document.createElement('strong');name.textContent=caption;fc.append(name);if(detail){const text=document.createElement('span');text.textContent=detail;fc.append(text);}}
+ figure.append(fc);return figure;
 }
 function renderMastersYear(){
  const year=mastersArchive.find(entry=>String(entry.year)===mastersYearSelect.value);if(!year)return;
@@ -109,7 +119,7 @@ function renderMastersYear(){
   const card=document.createElement('article');card.className='panel masters-gallery-card';
   const h=document.createElement('h3');h.textContent=division.division;card.append(h);
   const photos=document.createElement('div');photos.className='masters-gallery-photos';
-  photos.append(mastersFigure(division.championPhoto,division.champion,'Champion'),mastersFigure(division.groupPhoto,'Masters participants',division.division,true));card.append(photos);mastersGallery.append(card);
+  photos.append(mastersFigure(division.championPhoto,division.champion,'Champion'),mastersFigure(division.groupPhoto,'Masters participants',division.division,true,division.participants));card.append(photos);mastersGallery.append(card);
  }
 }
 function loadMastersArchive(){
