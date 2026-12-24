@@ -47,7 +47,17 @@
     ],
     {
       "photo": "tournament-01.webp",
-      "names": []
+      "names": [],
+      "additionalPhotos": [
+        {
+          "photo": "tournament-01-amateur.jpg",
+          "division": "Amateur Division",
+          "names": [
+            "Richard Lange",
+            "Butch Unger"
+          ]
+        }
+      ]
     }
   ],
   [

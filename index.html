@@ -183,7 +183,18 @@ function renderTournamentResult(value,featured=false){
      if(Array.isArray(photo.names)&&photo.names.length){const caption=document.createElement('figcaption');caption.textContent=photo.names.join(', ');figure.appendChild(caption);}
    }else figure.appendChild(placeholder());
    resultsPanel=document.createElement('div');resultsPanel.className='latest-result-details';
-   box.append(figure,resultsPanel);
+   if(Array.isArray(photo?.additionalPhotos)&&photo.additionalPhotos.length){
+     const photos=document.createElement('div');photos.className='latest-photo';photos.appendChild(figure);
+     for(const item of photo.additionalPhotos){
+       if(!item||typeof item.photo!=='string'||!item.photo)continue;
+       const extra=document.createElement('figure');extra.className='latest-photo';
+       const img=document.createElement('img');img.src=item.photo;img.alt=(item.division||'Tournament winners')+(item.names?.length?': '+item.names.join(', '):'');
+       img.addEventListener('error',()=>{img.replaceWith(placeholder());},{once:true});extra.appendChild(img);
+       if(Array.isArray(item.names)&&item.names.length){const caption=document.createElement('figcaption');caption.textContent=(item.division?item.division+': ':'')+item.names.join(', ');extra.appendChild(caption);}
+       photos.appendChild(extra);
+     }
+     box.append(photos,resultsPanel);
+   }else box.append(figure,resultsPanel);
  }
  const heading=document.createElement('h3');heading.textContent='Tournament #'+e[0]+' — '+e[1];resultsPanel.appendChild(heading);
  const meta=document.createElement('p');meta.textContent=e[2]+' · '+e[3]+(e[4]?' · Sponsor: '+e[4]:'');resultsPanel.appendChild(meta);
