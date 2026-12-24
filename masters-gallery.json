@@ -71,7 +71,20 @@
           "division": "Amateur Ladies",
           "champion": "Susan Lange",
           "championPhoto": "masters-photos/2026/amateur-ladies-champion.jpg",
-          "groupPhoto": "masters-photos/2026/amateur-ladies-group.jpg"
+          "groupPhoto": "masters-photos/2026/amateur-ladies-group.jpg",
+          "participants": {
+            "front": [
+              "Susan Lange",
+              "Monic McGraph",
+              "Karen Arreola"
+            ],
+            "back": [
+              "Marsha Feret",
+              "Kim Sievers",
+              "Diane Coons",
+              "Laura Dean"
+            ]
+          }
         }
       ]
     }
