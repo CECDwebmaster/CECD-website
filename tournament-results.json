@@ -47,7 +47,10 @@
     ],
     {
       "photo": "tournament-01.webp",
-      "names": [],
+      "names": [
+        "Richard Lange",
+        "Tom Winkelspecht"
+      ],
       "additionalPhotos": [
         {
           "photo": "tournament-01-amateur.jpg",
