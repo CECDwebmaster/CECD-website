@@ -114,18 +114,16 @@ try {const response=await fetch('players.json?rev=1',{cache:'no-store'});if(!res
 catch(e){document.querySelectorAll('.player-data').forEach(el=>el.textContent='Unable to load sample player data.');return;}
 const people=data.players.map(r=>({name:r[0],club:r[1],division:r[2],masters:+r[3],hof:+r[4],district:+r[5],state:+r[6]}));
 const sorts={};
-const expanded={};
-function draw(id,subset,field,defaultSort,topTwenty=false){
+function draw(id,subset,field,defaultSort,limitMasters=false){
 const root=document.getElementById(id);if(!root)return;
 const sort=sorts[id]||defaultSort;
-const ranked=topTwenty?[...subset].filter(p=>p[field]>0).sort((a,b)=>b[field]-a[field]||a.name.localeCompare(b.name)):subset;
-const selected=topTwenty&&!expanded[id]?ranked.slice(0,20):ranked;
+const ranked=limitMasters?[...subset].filter(p=>p[field]>0).sort((a,b)=>b[field]-a[field]||a.name.localeCompare(b.name)):subset;
+const selected=limitMasters&&sort!=='name'?ranked.slice(0,25):ranked;
 const ordered=[...selected].sort((a,b)=>sort==='name'?a.name.localeCompare(b.name):b[field]-a[field]||a.name.localeCompare(b.name));
-const isMasters=topTwenty && field==='masters';
-const emptySlots=isMasters?Math.max(0,20-ordered.length):0;
-root.innerHTML='<div class="toolbar"><button type="button" data-sort="name" class="'+(sort==='name'?'selected':'')+'">Player A–Z</button><button type="button" data-sort="points" class="'+(sort==='points'?'selected':'')+'">Points highest first</button>'+(topTwenty&&ranked.length>20?'<button type="button" data-view="toggle">'+(expanded[id]?'Show Top 20':'View All Players ('+ranked.length+')')+'</button>':'')+'</div><div class="tablewrap"><table><thead><tr><th>Player</th>'+(isMasters?'':'<th>Club</th>')+'<th>Points</th></tr></thead><tbody>'+ordered.map(p=>'<tr><td>'+escapeHtml(p.name)+'</td>'+(isMasters?'':'<td>'+escapeHtml(p.club)+'</td>')+'<td>'+p[field]+'</td></tr>').join('')+(isMasters?Array.from({length:emptySlots},(_,i)=>'<tr class="masters-pending"><td>—</td><td>—</td></tr>').join(''):'')+'</tbody></table></div>';
-root.querySelectorAll('button[data-sort]').forEach(btn=>btn.addEventListener('click',()=>{sorts[id]=btn.dataset.sort;draw(id,subset,field,defaultSort,topTwenty)}));
-const view=root.querySelector('button[data-view]');if(view)view.addEventListener('click',()=>{expanded[id]=!expanded[id];draw(id,subset,field,defaultSort,topTwenty)});
+const isMasters=limitMasters && field==='masters';
+const emptySlots=isMasters?Math.max(0,25-ordered.length):0;
+root.innerHTML='<div class="toolbar"><button type="button" data-sort="name" class="'+(sort==='name'?'selected':'')+'">Player A–Z</button><button type="button" data-sort="points" class="'+(sort==='points'?'selected':'')+'">Points highest first</button></div><div class="tablewrap"><table><thead><tr><th>Player</th>'+(isMasters?'':'<th>Club</th>')+'<th>Points</th></tr></thead><tbody>'+ordered.map(p=>'<tr><td>'+escapeHtml(p.name)+'</td>'+(isMasters?'':'<td>'+escapeHtml(p.club)+'</td>')+'<td>'+p[field]+'</td></tr>').join('')+(isMasters?Array.from({length:emptySlots},(_,i)=>'<tr class="masters-pending"><td>—</td><td>—</td></tr>').join(''):'')+'</tbody></table></div>';
+root.querySelectorAll('button[data-sort]').forEach(btn=>btn.addEventListener('click',()=>{sorts[id]=btn.dataset.sort;draw(id,subset,field,defaultSort,limitMasters)}));
 }
 let mastersStandings=null;
 try{const res=await fetch('masters-standings.json?rev=2',{cache:'no-store'});if(res.ok)mastersStandings=(await res.json()).divisions;}catch(e){}
