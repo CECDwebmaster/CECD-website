@@ -110,7 +110,7 @@ main{max-width:1200px} .panel{background:#fff;border:1px solid #b7d0df;border-ra
 <div class="heading"><h2>Partner Requests</h2><p>Find a partner for an upcoming CECD tournament</p></div>
 <div class="toolbar"><a class="action" href="#schedule">Back to Tournament Schedule</a></div>
 <div class="panel">
-<div class="partner-top"><h3>Players Seeking Partners</h3><a class="action" href="#partner-form-title" id="partner-jump">Request a Partner</a></div>
+<div class="partner-top"><h3>Players Seeking Partners</h3></div>
 <div role="status" id="partner-list-status">Loading partner requests…</div>
 <div class="tablewrap hidden" id="partner-list-wrap"><table class="partner-table"><thead><tr><th>Tournament</th><th>Date</th><th>Venue</th><th>Player</th><th>Status</th><th>Contact</th></tr></thead><tbody id="partner-list"></tbody></table></div>
 <p class="partner-foot">Already found a partner? <a href="mailto:Greg.sonesta@gmail.com?subject=CECD%20Partner%20Request%20Removal&amp;body=Please%20remove%20my%20partner%20request.%0AName%3A%0ATournament%3A">Notify the webmaster</a> to remove your listing.</p>
@@ -350,7 +350,6 @@ document.getElementById('cecd-copy').addEventListener('click',async()=>{if(!draf
  }
  if(!events.size){picker.options[0].textContent='No upcoming partner tournaments';document.getElementById('partner-send').disabled=true;}
  picker.addEventListener('change',()=>{const e=events.get(picker.value);f('venue').value=e?e.venue:'';f('date').value=e?e.date:''});
- document.getElementById('partner-jump').addEventListener('click',e=>{e.preventDefault();document.getElementById('partner-form-title').focus();document.getElementById('partner-form-title').scrollIntoView({behavior:'smooth',block:'start'});});
  form.addEventListener('submit',e=>e.preventDefault());
  form.addEventListener('keydown',e=>{if(e.key!=='Enter'||e.target.tagName!=='INPUT'||e.target.type==='checkbox')return;e.preventDefault();const fields=Array.from(form.elements).filter(el=>!el.readOnly&&!el.disabled);const next=fields[fields.indexOf(e.target)+1];if(next)next.focus();});
  function contactValid(value){return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(value)||(/^[+\d().\s-]+$/.test(value)&&value.replace(/\D/g,'').length>=7);}
